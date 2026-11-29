@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T11:15:07.374838+08:00",
+  "generatedAt": "2026-11-29T11:16:03.805373+08:00",
   "timezone": "Asia/Macau",
   "records": [
     {
@@ -9819,6 +9819,32 @@
       "sourceFile": "2026-11-29_IDOB2611260730106EP.jpg",
       "renterName": "",
       "extraName": "石"
+    },
+    {
+      "id": "2026-12-02_IDOB261129073004EUP",
+      "date": "2026/12/02",
+      "time": "20:00~21:00",
+      "court": "羽毛球6號場",
+      "renterCode": "4380",
+      "extraCode": "0843",
+      "codesConfident": true,
+      "image": "uploads/2026-12-02_IDOB261129073004EUP.jpg",
+      "sourceFile": "2026-12-02_IDOB261129073004EUP.jpg",
+      "renterName": "",
+      "extraName": "Wing"
+    },
+    {
+      "id": "2026-12-02_IDOB2611290730074P5",
+      "date": "2026/12/02",
+      "time": "21:00~22:00",
+      "court": "羽毛球6號場",
+      "renterCode": "9709",
+      "extraCode": "0843",
+      "codesConfident": true,
+      "image": "uploads/2026-12-02_IDOB2611290730074P5.jpg",
+      "sourceFile": "2026-12-02_IDOB2611290730074P5.jpg",
+      "renterName": "",
+      "extraName": "Wing"
     }
   ],
   "nameMap": {
