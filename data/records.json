@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:17:01.213216+08:00",
+  "generatedAt": "2026-12-12T11:17:29.532141+08:00",
   "timezone": "Asia/Macau",
   "records": [
     {
@@ -10768,6 +10768,110 @@
       "sourceFile": "2026-12-13_IDOB261210073006V8J.jpg",
       "renterName": "",
       "extraName": "Ayo"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073013CAE",
+      "date": "2026/12/15",
+      "time": "17:00~18:00",
+      "court": "羽毛球4號場",
+      "renterCode": "6232",
+      "extraCode": "9170",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073013CAE.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073013CAE.jpg",
+      "renterName": "",
+      "extraName": "濠祥"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073006XAL",
+      "date": "2026/12/15",
+      "time": "17:00~18:00",
+      "court": "羽毛球5號場",
+      "renterCode": "7369",
+      "extraCode": "1086",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073006XAL.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073006XAL.jpg",
+      "renterName": "",
+      "extraName": "柏熙"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073005PO7",
+      "date": "2026/12/15",
+      "time": "17:00~18:00",
+      "court": "羽毛球6號場",
+      "renterCode": "4380",
+      "extraCode": "6175",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073005PO7.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073005PO7.jpg",
+      "renterName": "",
+      "extraName": "家浩"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073011F5R",
+      "date": "2026/12/15",
+      "time": "17:00~18:00",
+      "court": "羽毛球7號場",
+      "renterCode": "0843",
+      "extraCode": "",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073011F5R.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073011F5R.jpg",
+      "renterName": "Wing",
+      "extraName": ""
+    },
+    {
+      "id": "2026-12-15_IDOB2612120730057G9",
+      "date": "2026/12/15",
+      "time": "18:00~19:00",
+      "court": "羽毛球4號場",
+      "renterCode": "",
+      "extraCode": "9170",
+      "codesConfident": false,
+      "image": "uploads/2026-12-15_IDOB2612120730057G9.jpg",
+      "sourceFile": "2026-12-15_IDOB2612120730057G9.jpg",
+      "renterName": "",
+      "extraName": "濠祥"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073008B7C",
+      "date": "2026/12/15",
+      "time": "18:00~19:00",
+      "court": "羽毛球5號場",
+      "renterCode": "9709",
+      "extraCode": "1086",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073008B7C.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073008B7C.jpg",
+      "renterName": "",
+      "extraName": "柏熙"
+    },
+    {
+      "id": "2026-12-15_IDOB26121207301083V",
+      "date": "2026/12/15",
+      "time": "18:00~19:00",
+      "court": "羽毛球6號場",
+      "renterCode": "9528",
+      "extraCode": "6175",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB26121207301083V.jpg",
+      "sourceFile": "2026-12-15_IDOB26121207301083V.jpg",
+      "renterName": "",
+      "extraName": "家浩"
+    },
+    {
+      "id": "2026-12-15_IDOB261212073005GV6",
+      "date": "2026/12/15",
+      "time": "18:00~19:00",
+      "court": "羽毛球7號場",
+      "renterCode": "4446",
+      "extraCode": "0843",
+      "codesConfident": true,
+      "image": "uploads/2026-12-15_IDOB261212073005GV6.jpg",
+      "sourceFile": "2026-12-15_IDOB261212073005GV6.jpg",
+      "renterName": "",
+      "extraName": "Wing"
     }
   ],
   "nameMap": {
