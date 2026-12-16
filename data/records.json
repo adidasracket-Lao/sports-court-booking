@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:18:23.042522+08:00",
+  "generatedAt": "2026-12-16T11:17:23.339806+08:00",
   "timezone": "Asia/Macau",
   "records": [
     {
@@ -10874,6 +10874,32 @@
       "extraName": "Wing"
     },
     {
+      "id": "2026-12-16_IDOB2612130730063CC",
+      "date": "2026/12/16",
+      "time": "20:00~21:00",
+      "court": "羽毛球6號場",
+      "renterCode": "7369",
+      "extraCode": "0843",
+      "codesConfident": true,
+      "image": "uploads/2026-12-16_IDOB2612130730063CC.jpg",
+      "sourceFile": "2026-12-16_IDOB2612130730063CC.jpg",
+      "renterName": "",
+      "extraName": "Wing"
+    },
+    {
+      "id": "2026-12-16_IDOB261213073007BVD",
+      "date": "2026/12/16",
+      "time": "21:00~22:00",
+      "court": "羽毛球6號場",
+      "renterCode": "9709",
+      "extraCode": "0843",
+      "codesConfident": true,
+      "image": "uploads/2026-12-16_IDOB261213073007BVD.jpg",
+      "sourceFile": "2026-12-16_IDOB261213073007BVD.jpg",
+      "renterName": "",
+      "extraName": "Wing"
+    },
+    {
       "id": "2026-12-17_IDOB2612140730096O8",
       "date": "2026/12/17",
       "time": "17:00~18:00",
@@ -10962,7 +10988,7 @@
       "image": "uploads/2026-12-18_IDOB261215073005IIEE.jpg",
       "sourceFile": "2026-12-18_IDOB261215073005IIEE.jpg",
       "renterName": "",
-      "extraName": ""
+      "extraName": "王熙喬"
     },
     {
       "id": "2026-12-18_IDOB261215073005BS2",
@@ -11017,6 +11043,19 @@
       "extraName": "聰"
     },
     {
+      "id": "2026-12-18_IDOB261215075238TUN",
+      "date": "2026/12/18",
+      "time": "21:00~22:00",
+      "court": "羽毛球12號場",
+      "renterCode": "",
+      "extraCode": "",
+      "codesConfident": false,
+      "image": "uploads/2026-12-18_IDOB261215075238TUN.jpg",
+      "sourceFile": "2026-12-18_IDOB261215075238TUN.jpg",
+      "renterName": "",
+      "extraName": ""
+    },
+    {
       "id": "2026-12-18_IDOB2612150730061OT",
       "date": "2026/12/18",
       "time": "21:00~22:00",
@@ -11040,7 +11079,20 @@
       "image": "uploads/2026-12-18_IDOB261215073008NWH.jpg",
       "sourceFile": "2026-12-18_IDOB261215073008NWH.jpg",
       "renterName": "",
-      "extraName": ""
+      "extraName": "王熙喬"
+    },
+    {
+      "id": "2026-12-18_IDOB261215073010OCZ",
+      "date": "2026/12/18",
+      "time": "21:00~22:00",
+      "court": "羽毛球7號場",
+      "renterCode": "6232",
+      "extraCode": "5142",
+      "codesConfident": true,
+      "image": "uploads/2026-12-18_IDOB261215073010OCZ.jpg",
+      "sourceFile": "2026-12-18_IDOB261215073010OCZ.jpg",
+      "renterName": "",
+      "extraName": "聰"
     }
   ],
   "nameMap": {
@@ -11068,6 +11120,7 @@
     "8550": "君博",
     "2140": "石",
     "813": "萬子軒",
-    "8646": "龍"
+    "8646": "龍",
+    "4943": "王熙喬"
   }
 }
